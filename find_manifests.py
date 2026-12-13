@@ -14,9 +14,10 @@ SEARCH_MAX_AGE_DAYS = 21  # kërkimi vetë: mos shfaq repo me push më të vjet�
 RAW_WORKERS = 12        # sa repo-t kontrollohen njëkohësisht (raw.githubusercontent nuk ka limit)
 
 QUERIES = [
-    '"nuvio" "main* manifest.json" in:name,description,readme',
-    '"nuvio * providers" in:name,description,readme',
-    '"nuvio * plugins" "manifest.json" in:name,description,readme',
+    #'"nuvio" "main* manifest.json" in:name,description,readme',
+    #'"nuvio * providers" in:name,description,readme',
+    #'"nuvio * plugins" "manifest.json" in:name,description,readme',
+    '"nuvio" "providers" "manifest.json" in:name,description,readme',
     # shto fraza këtu sipas dëshirës
 ]
 # ====================================================
