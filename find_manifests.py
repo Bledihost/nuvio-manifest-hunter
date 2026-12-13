@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 # ==================== KONFIGURIMI ====================
 PAGES = 2               # sa faqe për çdo kërkim (100 repos/faqe)
 MAX_AGE_DAYS = 21       # vetëm manifest-e të përditësuara brenda 3 javësh
+SEARCH_MAX_AGE_DAYS = 21  # kërkimi vetë: mos shfaq repo me push më të vjetër se kaq
 RAW_WORKERS = 12        # sa repo-t kontrollohen njëkohësisht (raw.githubusercontent nuk ka limit)
 
 QUERIES = [
@@ -24,10 +25,11 @@ TOKEN = os.environ["GH_TOKEN"]
 API = "https://api.github.com"
 OUT_FILE = "nuvio-manifests.txt"
 
+# --- AUTO-LIMIT: GitHub Search API lejon 10 kërkime/min ---
 GITHUB_SEARCH_LIMIT = 10
 SAFE_REQUESTS = GITHUB_SEARCH_LIMIT - 1
-SLEEP_BETWEEN_SEARCHES = 60 / SAFE_REQUESTS   # ~6.7s
-SLEEP_BETWEEN_COMMITS = 0.5                   # commits API: 5000/orë → 0.5s shumë i sigurt
+SLEEP_BETWEEN_SEARCHES = 60 / SAFE_REQUESTS      # ~6.7s mes kërkimeve
+SLEEP_BETWEEN_COMMITS = 0.5                      # commits API: 5000/orë → 0.5s e sigurt
 
 # ---------------- ndihmës ----------------
 
@@ -49,9 +51,10 @@ def fetch_text(url):
         return None
 
 def is_recent(date_str, max_age_days):
+    """True nëse data është brenda max_age_days (strikte, me orë)."""
     dt = datetime.datetime.fromisoformat(date_str.replace("Z", "+00:00"))
-    age = datetime.datetime.now(datetime.timezone.utc) - dt
-    return age.days <= max_age_days
+    age_seconds = (datetime.datetime.now(datetime.timezone.utc) - dt).total_seconds()
+    return age_seconds <= max_age_days * 86400
 
 def is_nuvio_manifest(text):
     """True vetëm nëse JSON ka 'scrapers' OSE 'providers' (listë jo-boshe)."""
@@ -69,8 +72,13 @@ def is_nuvio_manifest(text):
 # ---------------- hapat ----------------
 
 def search_repos(query, pages):
+    """Faza 1: kërko repos me filtrin e moshës (pushed:>DATA)."""
     repos = []
-    q = urllib.parse.quote(query)
+    cutoff = (datetime.datetime.now(datetime.timezone.utc)
+              - datetime.timedelta(days=SEARCH_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    full_query = f"{query} pushed:>{cutoff}"
+    q = urllib.parse.quote(full_query)
+    print(f"  (me filtrin pushed:>{cutoff})")
     for page in range(1, pages + 1):
         url = f"{API}/search/repositories?q={q}&sort=updated&order=desc&per_page=100&page={page}"
         data = gh_get(url)
@@ -83,17 +91,17 @@ def search_repos(query, pages):
     return repos
 
 def check_manifest(full_name, branch):
-    """Hapi 1+2: a ekziston manifest.json dhe a është format Nuvio? (parallel, pa limit)"""
+    """Faza 2: a ekziston manifest.json dhe a është format Nuvio? (parallel, pa limit)."""
     raw_url = f"https://raw.githubusercontent.com/{full_name}/{branch}/manifest.json"
     text = fetch_text(raw_url)
     if text is None:
-        return None                              # nuk ekziston
+        return None
     if not is_nuvio_manifest(text):
-        return None                              # ekziston por NUK është manifest Nuvio
+        return None
     return raw_url
 
 def get_manifest_date(full_name):
-    """Hapi 3: data e fundit e ndryshimit të manifest.json (commits API)."""
+    """Faza 3: data e fundit e ndryshimit të manifest.json (commits API)."""
     url = f"{API}/repos/{full_name}/commits?path=manifest.json&per_page=1"
     try:
         data = gh_get(url)
@@ -115,11 +123,11 @@ def main():
     for query in QUERIES:
         print(f"Kërkim: {query}")
         for full_name, branch in search_repos(query, PAGES):
-            all_repos[full_name] = branch
+            all_repos[full_name] = branch   # deduplikim automatik
         time.sleep(SLEEP_BETWEEN_SEARCHES)
     print(f"\n{len(all_repos)} repos unike. Duke kontrolluar manifest-et (parallel)...")
 
-    # --- FAZA 2: ekziston + format Nuvio (shpejtë, paralel) ---
+    # --- FAZA 2: ekziston + format Nuvio ---
     candidates = []
     with ThreadPoolExecutor(max_workers=RAW_WORKERS) as ex:
         futures = {ex.submit(check_manifest, name, branch): name
@@ -135,11 +143,10 @@ def main():
             time.sleep(random.uniform(0.1, 0.3))
     print(f"\n✅ {len(candidates)} manifest-e Nuvio të gjetura. Duke kontrolluar moshën...")
 
-    # --- FAZA 3: mosha ≤ MAX_AGE_DAYS (sequential, commits API) ---
+    # --- FAZA 3: mosha ≤ MAX_AGE_DAYS ---
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=MAX_AGE_DAYS)
     kept, dropped_old = [], 0
     for raw_url in candidates:
-        # nxirre owner/repo nga raw URL: .../{owner}/{repo}/{branch}/manifest.json
         parts = raw_url.split("/")
         full_name = f"{parts[3]}/{parts[4]}"
         date = get_manifest_date(full_name)
@@ -151,12 +158,12 @@ def main():
             dropped_old += 1
             print(f"  ⏭️  {full_name} (i vjetër: {date[:10] if date else 'i panjohur'})")
 
-    # --- FAZA 4: ruaj ---
+    # --- FAZA 4: ruaj (më i riu i pari) ---
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         f.write(f"# Nuvio manifests — përditësimi i fundit: {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}\n")
         f.write(f"# Filtruar: manifest.json Nuvio, të përditësuara brenda {MAX_AGE_DAYS} ditësh (pas {cutoff:%Y-%m-%d})\n")
         f.write(f"# Gjithsej: {len(kept)}\n\n")
-        for raw_url, date in sorted(kept):
+        for raw_url, date in sorted(kept, key=lambda x: x[1], reverse=True):
             f.write(f"{raw_url}\n")
 
     print(f"\nU ruajtën {len(kept)} URL në {OUT_FILE} (u hoqën {dropped_old} të vjetër)")
