@@ -13,9 +13,9 @@ MAX_AGE_DAYS = 21       # vetëm manifest-e të përditësuara brenda 3 javësh
 RAW_WORKERS = 12        # sa repo-t kontrollohen njëkohësisht (raw.githubusercontent nuk ka limit)
 
 QUERIES = [
-    'nuvio manifest.json in:name,description,readme',
-    'nuvio provider in:name,description,readme',
-    'nuvio scraper in:name,description,readme',
+    '"nuvio" "main* manifest.json" in:name,description,readme',
+    '"nuvio * providers" in:name,description,readme',
+    '"nuvio * plugins" "manifest.json" in:name,description,readme',
     # shto fraza këtu sipas dëshirës
 ]
 # ====================================================
