@@ -1,7 +1,11 @@
-# Nuvio manifests — përditësimi i fundit: 2026-12-14 10:49 UTC
+# Nuvio manifests — përditësimi i fundit: 2026-12-14 14:07 UTC
 # Filtruar: manifest.json Nuvio, të përditësuara brenda 21 ditësh (pas 2026-11-23)
 # Gjithsej: 84
 
+https://raw.githubusercontent.com/niakw/NiakVIO/main/manifest.json
+https://raw.githubusercontent.com/qwertyuiop8899/PriSynx/main/manifest.json
+https://raw.githubusercontent.com/SamulVanunu/vadi/master/manifest.json
+https://raw.githubusercontent.com/nellon86/zuppa-di-latte/main/manifest.json
 https://raw.githubusercontent.com/Imm0rtal001/knox/main/manifest.json
 https://raw.githubusercontent.com/pnthancyb/hans-mega/main/manifest.json
 https://raw.githubusercontent.com/pirs02/Nuvio-Repack-Latam/main/manifest.json
@@ -9,7 +13,6 @@ https://raw.githubusercontent.com/iHagosss/UltimateRepo/main/manifest.json
 https://raw.githubusercontent.com/Nahiro18/Nuvio/main/manifest.json
 https://raw.githubusercontent.com/Mansmarketingweb/nuvio-cinemaos-sources/main/manifest.json
 https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/manifest.json
-https://raw.githubusercontent.com/SamulVanunu/vadi/master/manifest.json
 https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/main/manifest.json
 https://raw.githubusercontent.com/big1mosha/big1-nuvio/main/manifest.json
 https://raw.githubusercontent.com/Gowaru/gowaru-nuvio-providers/main/manifest.json
@@ -17,7 +20,6 @@ https://raw.githubusercontent.com/kovacsalexandru/stremio-magyar-plugin/main/man
 https://raw.githubusercontent.com/kovacsalexandru/stremio-sandu-plugin/main/manifest.json
 https://raw.githubusercontent.com/kovacsalexandru/nuvio-sandu/main/manifest.json
 https://raw.githubusercontent.com/Ashuraa/NuvioFrPlugin/main/manifest.json
-https://raw.githubusercontent.com/rawsilex/nuvio-plugin/main/manifest.json
 https://raw.githubusercontent.com/christtakoudoum-ux/nuvio-filtered-providers/main/manifest.json
 https://raw.githubusercontent.com/aqueelahmed147/Accurate/main/manifest.json
 https://raw.githubusercontent.com/HasibulHasan098/Movio/main/manifest.json
@@ -40,10 +42,8 @@ https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json
 https://raw.githubusercontent.com/RISHAD-HASAN/Nuvio-Scrapper/main/manifest.json
 https://raw.githubusercontent.com/zeeelanddd-pixel/anichin-care-nuvio/main/manifest.json
 https://raw.githubusercontent.com/mrrewilh/mecra/main/manifest.json
-https://raw.githubusercontent.com/niakw/NiakVIO/main/manifest.json
 https://raw.githubusercontent.com/obitoaldahan7-star/nuvio-vixsrc-/main/manifest.json
 https://raw.githubusercontent.com/KhooLy/nuvio-providers/master/manifest.json
-https://raw.githubusercontent.com/qwertyuiop8899/PriSynx/main/manifest.json
 https://raw.githubusercontent.com/sonnybstmin-cloud/nuvio-critiques-fr/main/manifest.json
 https://raw.githubusercontent.com/Om0019/FLAX-Plugins/main/manifest.json
 https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/manifest.json
