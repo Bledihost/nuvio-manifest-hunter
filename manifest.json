@@ -1,0 +1,1098 @@
+{
+  "name": "new-git SUPERTOTAL (cumulative)",
+  "version": "2026-12-13",
+  "scrapers": [
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "",
+      "version": "1.0.7",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/4khdhub.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive arşivi; HubCloud üzerinden R2 doğrudan MKV, film + dizi",
+      "version": "1.0.9",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "hi",
+        "en"
+      ]
+    },
+    {
+      "id": "imdbplay",
+      "name": "IMDbPlay",
+      "description": "Direct HLS streams from VidBolt servers (imdbplay.tech), looked up by TMDB/IMDb ID",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/aqueelahmed147/Accurate/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/imdbplay.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "ds-arc018",
+      "name": "arc018",
+      "description": "[verified] arc018.stream. verified and online",
+      "version": "0.2.0",
+      "manifest": "https://raw.githubusercontent.com/Diegiwg/nuvio-repos/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/ds-arc018.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "french-frembed-hosts",
+      "name": "Sources FR",
+      "description": "Frembed / Hosts · TMDB discovery; shared host extraction, audio/quality inspection and native TV compatibility.",
+      "version": "1.8.35",
+      "manifest": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Nuvio_movix/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/french-frembed-hosts.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mpd"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "hasSettings": true
+    },
+    {
+      "id": "french-movix-catalogues",
+      "name": "Sources FR",
+      "description": "Movix / Catalogues · Public Wiflix, FStream and Coflix lists; exact TMDB episodes, shared native host resolvers.",
+      "version": "1.8.35",
+      "manifest": "https://raw.githubusercontent.com/jeanmailpoubelle-rgb/Nuvio_movix/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/french-movix-catalogues.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mpd"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "hasSettings": true
+    },
+    {
+      "id": "ds-subsl",
+      "name": "SubSL",
+      "description": "[verified] subsl.top. verified and online",
+      "version": "0.2.0",
+      "manifest": "https://raw.githubusercontent.com/Diegiwg/nuvio-repos/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/ds-subsl.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vumeto",
+      "name": "Vumeto",
+      "description": "[verified] vumeto.live. verified and online",
+      "version": "0.2.0",
+      "manifest": "https://raw.githubusercontent.com/Diegiwg/nuvio-repos/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/vumeto.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "moviesHunt",
+      "name": "MoviesHunt.",
+      "description": "Provider: MoviesHunt | Multi-Lang • Nuvio TV / Fire TV compatible",
+      "version": "1.5.0",
+      "manifest": "https://raw.githubusercontent.com/Imm0rtal001/knox/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/moviesHunt.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "wiocinema-cinestream",
+      "name": "WioCinema • CineStream",
+      "description": "Global multi-source movie and series provider (Vidup, Hexa, VidFast, Vidcore, Xpass).",
+      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/wiocinema-cinestream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "wiosinema-vidup",
+      "name": "WioSinema • Vidup",
+      "description": "CineStream Vidup doğrudan TMDB sağlayıcısı.",
+      "version": "0.2.0",
+      "manifest": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/wiosinema-vidup.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "hdhub",
+      "name": "HDHub",
+      "description": "Direct MKV links from 4khdhub",
+      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/KhooLy/nuvio-providers/master/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/hdhub.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "template-provider",
+      "name": "Custom Stream Verifier",
+      "description": "4K IMAX > HDR > DV > Multi-Audio > 1080p throughput-verified streams",
+      "version": "1.0.2",
+      "manifest": "https://raw.githubusercontent.com/spyro-krish/Nuvio-Streamer/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/template-provider.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global Kaynaklar",
+      "description": "Türkçe dışı film/dizi kaynakları (İngilizce/çok dilli, kamu malı filmler) + OpenSubtitles altyazı",
+      "version": "0.10.0",
+      "manifest": "https://raw.githubusercontent.com/SamulVanunu/vadi/master/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/global.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "4khdhubnew",
+      "name": "4KHDHub-NEW",
+      "description": "4KHDHub v2 - broader catalog.",
+      "version": "2.0.0",
+      "manifest": "https://raw.githubusercontent.com/iHagosss/UltimateRepo/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/4khdhubnew.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "description": "Films et séries VF/VOSTFR sur nakios.live : toutes les sources de chaque version (vidzy, uqload…) résolues en direct.",
+      "version": "1.1.1",
+      "manifest": "https://raw.githubusercontent.com/Gowaru/gowaru-nuvio-providers/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/nakios.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ]
+    },
+    {
+      "id": "cinejoy",
+      "name": "CineJoy",
+      "description": "Direct HLS streams from CineJoy (wing.st), looked up by TMDB ID",
+      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/aqueelahmed147/Accurate/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/cinejoy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "limitless-vidlink",
+      "name": "Vidlink",
+      "description": "Confirmed standalone Nexus-owned Vidlink provider using the general Nexus audio/subtitle decision tree. Caption tracks from the Vidlink payload are exposed to Nuvio; English-original content can fall back to [DUB], while non-English streams without subtitle/audio evidence remain [UNK].",
+      "version": "1.2.0",
+      "manifest": "https://raw.githubusercontent.com/limitlessandre/Limitless-Nuviostream/Limitless-Master-Nexus/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/limitless-vidlink.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn"
+      ]
+    },
+    {
+      "id": "popwatch",
+      "name": "PopWatch",
+      "description": "Kendi scraper ağı (7 kaynak); film + dizi, SRT altyazı",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/popwatch.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "HDHub4u streams with release tags, codecs and separate quality choices",
+      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/RISHAD-HASAN/Nuvio-Scrapper/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "7movies",
+      "name": "7Movies",
+      "description": "7movies.ac sources (VidLink + direct fallback) - direct MP4/HLS/MKV with subtitles",
+      "version": "1.0.7",
+      "manifest": "https://raw.githubusercontent.com/BoyPalab2023/direct-streams-providers/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/7movies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "peachify",
+      "name": "Peachify",
+      "description": "Direct HLS and MP4 streams from Peachify (Orion, Vidzee, Nitno, Vidy, Hexon), looked up by TMDB/IMDb ID",
+      "version": "3.3.1",
+      "manifest": "https://raw.githubusercontent.com/aqueelahmed147/Accurate/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/peachify.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "vidbolt",
+      "name": "VidBolt",
+      "description": "1080p HLS; HLS içinde 10 dilde ses + 5 altyazı",
+      "version": "1.0.6",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/vidbolt.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "patron-dort-khd",
+      "name": "PatronDortKHD",
+      "description": "4KHDHub tabanli film ve dizi stream linkleri. @patr0n tarafindan gelistirildi.",
+      "version": "2.0.0",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/patron-dort-khd.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "fastrion",
+      "name": "Fastrion.",
+      "description": "SweetFox • Up-to 2160p • Mainstream",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/fastrion.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "hexion",
+      "name": "Hexion.",
+      "description": "4kHdHub • Up-to 4k • Multi-lang",
+      "version": "1.5.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/hexion.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true
+    },
+    {
+      "id": "kethrax",
+      "name": "Kethrax.",
+      "description": "VixSrc • Italian & English",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/kethrax.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "it"
+      ]
+    },
+    {
+      "id": "qyrvaen",
+      "name": "Qyrvaen.",
+      "description": "Provider: HDHub4u | Multi-lang",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/qyrvaen.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "solunix",
+      "name": "Solunix.",
+      "description": "VegaMovies (HC & VC) • Up-to 4k • Mainstream",
+      "version": "1.4.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/solunix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true
+    },
+    {
+      "id": "tyvrel",
+      "name": "Tyvrel.",
+      "description": "Nxsha • 1080p • Mainstream",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/tyvrel.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "maelith",
+      "name": "Maelith.",
+      "description": "Mapple • Up-to 2160p • Mainstream",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/maelith.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "fyndra",
+      "name": "Fyndra.",
+      "description": "FshareTV • Vintage Movies",
+      "version": "1.4.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/fyndra.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "cinezo",
+      "name": "Cinezo",
+      "description": "Cinezo (cinezo.gd) VidNest + ScreenScape servers: Hindi dubs, multi-audio and English up to 4K, with subtitles. Hindi first; every link is checked.",
+      "version": "1.0.21",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/cinezo.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te"
+      ]
+    },
+    {
+      "id": "nxsha",
+      "name": "Nxsha",
+      "description": "Nxsha (nxsha.space): the site's own rows and search, with its multi-server links (Nitro, Citadel, Prism, HubCloud, 4K-Hub, mahalala, CastVid…) in every audio track they offer",
+      "version": "1.0.9",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/nxsha.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "rivestream",
+      "name": "RiveStream",
+      "description": "RiveStream (rivestream.ru) - TMDB-powered catalog of movies and TV shows, streamed from rivestream's server backends (Citadel, Prvibd, River, Kutti, Gbru, HindiSk) plus MhPly, AwsPly, VidPi and HDHub as fallbacks. Hindi audio is listed first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali.",
+      "version": "1.0.17",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/rivestream.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "mal",
+        "bn"
+      ]
+    },
+    {
+      "id": "vidbox",
+      "name": "Vidbox",
+      "description": "Vidbox (vidbox.vc) - TMDB catalog of movies and TV shows with Nxsha multi-language servers. Hindi audio first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali. Every link is checked before it is shown.",
+      "version": "1.0.17",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/vidbox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "mal",
+        "bn"
+      ]
+    },
+    {
+      "id": "izlelan-garp",
+      "name": "Garp",
+      "description": "Film",
+      "version": "1.14.644",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/izlelan-garp.js",
+      "enabled": true,
+      "formats": [],
+      "logo": "",
+      "contentLanguage": []
+    },
+    {
+      "id": "izlelan-ryuma",
+      "name": "Ryuma",
+      "description": "Film",
+      "version": "1.14.644",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/izlelan-ryuma.js",
+      "enabled": true,
+      "formats": [],
+      "logo": "",
+      "contentLanguage": []
+    },
+    {
+      "id": "izlelan-clover",
+      "name": "Clover",
+      "description": "Film • Dizi",
+      "version": "1.14.644",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/izlelan-clover.js",
+      "enabled": true,
+      "formats": [],
+      "logo": "",
+      "contentLanguage": []
+    },
+    {
+      "id": "izlelan-rayleigh",
+      "name": "Rayleigh",
+      "description": "Film • Dizi",
+      "version": "1.14.644",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/izlelan-rayleigh.js",
+      "enabled": true,
+      "formats": [],
+      "logo": "",
+      "contentLanguage": []
+    },
+    {
+      "id": "izlelan-jinbe",
+      "name": "Jinbe",
+      "description": "Film • Dizi",
+      "version": "1.14.644",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/izlelan-jinbe.js",
+      "enabled": true,
+      "formats": [],
+      "logo": "",
+      "contentLanguage": []
+    },
+    {
+      "id": "nuvio-addons-wiosinema-vidup",
+      "name": "WioSinema • Vidup",
+      "description": "CineStream Vidup doğrudan TMDB sağlayıcısı.",
+      "version": "0.2.0",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/nuvio-addons-wiosinema-vidup.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "ultra-4k",
+      "name": "Ultra 4K",
+      "description": "\ud83d\udc8e 4KHDHub + MoviesDrive: 4K / 1080p / 720p MKV (REMUX, Dolby Vision, HDR). Best quality, arrives a few seconds later.",
+      "version": "1.0.11",
+      "manifest": "https://raw.githubusercontent.com/sezercaliskan249/nuvio-ultra/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/ultra-4k.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "tr"
+      ]
+    },
+    {
+      "id": "ultra-hd",
+      "name": "Ultra HD",
+      "description": "⚡ Vidlink + VidRock: fast 1080p / 720p MP4 and HLS links.",
+      "version": "1.0.11",
+      "manifest": "https://raw.githubusercontent.com/sezercaliskan249/nuvio-ultra/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/ultra-hd.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "tr"
+      ]
+    },
+    {
+      "id": "fmovies",
+      "name": "FMovies",
+      "description": "FMoviess (fmoviess.tv) — HD movies & TV shows with Trending / Latest rows. MoviesAPI multi-quality HLS with subtitles, plus a VidAPI/MovieBox backup for titles MoviesAPI lacks (and VixSrc where reachable). Every link is checked before it is shown.",
+      "version": "1.0.17",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/fmovies.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "cinehd",
+      "name": "CineHD",
+      "description": "CineHD (cinehd.vc) — movies & series from a TMDB catalog with many servers per title (MhPly/AwsPly Hindi, Nitro multi-audio, HDHub, Rock HLS, MovieBox, VidAPI…). Every link is checked before it is shown; Hindi first.",
+      "version": "1.0.19",
+      "manifest": "https://raw.githubusercontent.com/Skywave22/Plugins-TJ/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/cinehd.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "description": "İtalyanca/İngilizce çift sesli HLS; 6+ dilde VTT altyazı",
+      "version": "1.0.4",
+      "manifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/vixsrc.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "it"
+      ]
+    },
+    {
+      "id": "brellor",
+      "name": "Brellor.",
+      "description": "Internet Archive • Classic/Vintage",
+      "version": "1.1.0",
+      "manifest": "https://raw.githubusercontent.com/Ashishsri2018/nuvio-plugin/pages/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/brellor.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvioaddons-patron-dort-khd",
+      "name": "PatronDortKHD",
+      "description": "4KHDHub tabanli film ve dizi stream linkleri. @patr0n tarafindan gelistirildi.",
+      "version": "2.0.0",
+      "manifest": "https://raw.githubusercontent.com/requmen/trhub-nuvio-manifest/main/manifest.json",
+      "author": "new-git (source: raw.githubusercontent.com)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Bledihost/kerkimi/main/super/nuvioaddons-patron-dort-khd.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    }
+  ]
+}
