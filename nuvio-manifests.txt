@@ -1,27 +1,33 @@
-# Nuvio manifests — përditësimi i fundit: 2026-12-19 20:56 UTC
-# Filtruar: manifest.json Nuvio, të përditësuara brenda 21 ditësh (pas 2026-11-28)
+# Nuvio manifests — përditësimi i fundit: 2026-12-21 09:52 UTC
+# Filtruar: manifest.json Nuvio, të përditësuara brenda 21 ditësh (pas 2026-11-30)
 # Gjithsej: 86
 
+https://raw.githubusercontent.com/qwertyuiop8899/PriSynx/main/manifest.json
+https://raw.githubusercontent.com/christtakoudoum-ux/nuvio-filtered-providers/main/manifest.json
 https://raw.githubusercontent.com/iHagosss/UltimateRepo/main/manifest.json
+https://raw.githubusercontent.com/pirs02/Nuvio-Repack-Latam/main/manifest.json
+https://raw.githubusercontent.com/Dazaike/nuvio-yosu/main/manifest.json
+https://raw.githubusercontent.com/ali8626/nuvio-providers/main/manifest.json
+https://raw.githubusercontent.com/mhtakif/nuvio-mhta-4k/main/manifest.json
+https://raw.githubusercontent.com/Imm0rtal001/knox/main/manifest.json
+https://raw.githubusercontent.com/pnthancyb/hans-mega/main/manifest.json
 https://raw.githubusercontent.com/niakw/NiakVIO/main/manifest.json
-https://raw.githubusercontent.com/andreygerrard777/nuvio-uk-providers/main/manifest.json
+https://raw.githubusercontent.com/Diegiwg/nuvio-repos/main/manifest.json
 https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/manifest.json
 https://raw.githubusercontent.com/streamcraftlabs/nuvio-plugin/main/manifest.json
+https://raw.githubusercontent.com/harshfound/nuvio-anime/main/manifest.json
+https://raw.githubusercontent.com/mariancabodia-wq/nuvio-desenflix/main/manifest.json
+https://raw.githubusercontent.com/mariancabodia-wq/nuvio-mangakids/main/manifest.json
+https://raw.githubusercontent.com/andreygerrard777/nuvio-uk-providers/main/manifest.json
 https://raw.githubusercontent.com/david325345/nuvio-plugins/main/manifest.json
 https://raw.githubusercontent.com/nuttypretender/Nuvio-HDFull/main/manifest.json
-https://raw.githubusercontent.com/Imm0rtal001/knox/main/manifest.json
-https://raw.githubusercontent.com/Diegiwg/nuvio-repos/main/manifest.json
 https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/manifest.json
 https://raw.githubusercontent.com/latinokodi/latinuvio-V2/main/manifest.json
 https://raw.githubusercontent.com/6i800n/Beern-addon/main/manifest.json
-https://raw.githubusercontent.com/qwertyuiop8899/PriSynx/main/manifest.json
-https://raw.githubusercontent.com/pnthancyb/hans-mega/main/manifest.json
 https://raw.githubusercontent.com/G2nOOn/Nuvio-Plugin/main/manifest.json
-https://raw.githubusercontent.com/mhtakif/nuvio-fmhy-4k/main/manifest.json
 https://raw.githubusercontent.com/mayurgj/nama/main/manifest.json
 https://raw.githubusercontent.com/nellon86/zuppa-di-latte/main/manifest.json
-https://raw.githubusercontent.com/Dazaike/nuvio-yosu/main/manifest.json
-https://raw.githubusercontent.com/ali8626/nuvio-providers/main/manifest.json
+https://raw.githubusercontent.com/techmind09/hungrysturdy/main/manifest.json
 https://raw.githubusercontent.com/omartetano99/nuvio-plugin-iraq/main/manifest.json
 https://raw.githubusercontent.com/k5rs4n/nuvio-tr-mega/main/manifest.json
 https://raw.githubusercontent.com/flix-dlp/All-in-One-Nuvio/main/manifest.json
@@ -41,14 +47,12 @@ https://raw.githubusercontent.com/izjx7/nuvio-arabic/main/manifest.json
 https://raw.githubusercontent.com/Nahiro18/Nuvio/main/manifest.json
 https://raw.githubusercontent.com/alluderko/fastshare-direct-test/main/manifest.json
 https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json
-https://raw.githubusercontent.com/pirs02/Nuvio-Repack-Latam/main/manifest.json
 https://raw.githubusercontent.com/Mansmarketingweb/nuvio-cinemaos-sources/main/manifest.json
 https://raw.githubusercontent.com/big1mosha/big1-nuvio/main/manifest.json
 https://raw.githubusercontent.com/kovacsalexandru/stremio-magyar-plugin/main/manifest.json
 https://raw.githubusercontent.com/kovacsalexandru/stremio-sandu-plugin/main/manifest.json
 https://raw.githubusercontent.com/kovacsalexandru/nuvio-sandu/main/manifest.json
 https://raw.githubusercontent.com/Ashuraa/NuvioFrPlugin/main/manifest.json
-https://raw.githubusercontent.com/christtakoudoum-ux/nuvio-filtered-providers/main/manifest.json
 https://raw.githubusercontent.com/aqueelahmed147/Accurate/main/manifest.json
 https://raw.githubusercontent.com/HasibulHasan098/Movio/main/manifest.json
 https://raw.githubusercontent.com/shivam7042263411-coder/nuvio-animepahe/main/manifest.json
@@ -84,7 +88,3 @@ https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json
 https://raw.githubusercontent.com/codeineXO/dhakaflix-plugin/main/manifest.json
 https://raw.githubusercontent.com/MatthewAntunes/OminiStream-BR/main/manifest.json
 https://raw.githubusercontent.com/ntvampire/ruvk-nuvio-plugin/main/manifest.json
-https://raw.githubusercontent.com/requmen/cs-host-bridge/main/manifest.json
-https://raw.githubusercontent.com/SadmanHadi/nuvio-dhakaflix/main/manifest.json
-https://raw.githubusercontent.com/budd-web/nuvio-trt-arsiv/main/manifest.json
-https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/main/manifest.json
